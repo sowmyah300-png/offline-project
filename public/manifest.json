@@ -1,0 +1,18 @@
+{
+  "name": "AEGIS — Offline Life Survival Intelligence",
+  "short_name": "AEGIS",
+  "description": "When the world goes offline, AEGIS keeps you prepared.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#00f0ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AEGIS — Offline Life Survival Intelligence. Make safer, smarter decisions when connectivity, battery, money, time or information is limited." />
+    <meta name="theme-color" content="#00f0ff" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>AEGIS — Offline Life Survival Intelligence</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Register service worker for offline support
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then(() => console.log("[AEGIS] Service worker registered"))
+            .catch((err) => console.log("[AEGIS] SW registration failed:", err));
+        });
+      }
+    </script>
+  </body>
+</html>
